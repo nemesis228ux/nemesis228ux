@@ -29,6 +29,11 @@
     <img src="https://img.shields.io/badge/CS50's%20Python-Harvard%20University-0e75b6?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50P Certificate" />
   </a>
 </p>
+<p align="left">
+  <a href="https://certificates.cs50.io/9ae5186c-ebef-4545-90a8-b7e9e6717b29.png?size=A4" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/CS50's%20SQL-Harvard%20University-0e75b6?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50P Certificate" />
+  </a>
+</p>
 
 <br>
 
